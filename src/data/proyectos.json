@@ -1,0 +1,36 @@
+[
+  {
+    "id": "proj-casacoima-ii",
+    "titulo": "Vivienda Unifamiliar Sector Casacoima II",
+    "ubicacion": "Carirubana, Estado Falcón",
+    "anio": 2026,
+    "categoria": "Diseño Estructural",
+    "descripcion_corta": "Diseño estructural y memoria de cálculos en concreto armado para vivienda unifamiliar con área de sala en doble altura, 7 losas nervadas, pórticos resistentes y fundaciones arriostradas.",
+    "descripcion_larga": "Desarrollo completo de la memoria descriptiva y de cálculos estructurales (15 páginas) para una vivienda unifamiliar de una planta ubicada en el sector Casacoima II, Municipio Carirubana. La estructura en concreto armado (f'c = 210 kg/cm², acero Grado 60) contempla altura general de 2,90 m y sala en doble altura de 3,80 m, sistema de envigado con 7 losas nervadas armadas en una dirección (E = 20 cm, luces hasta 4,00 m), vigas de carga de 30x40 cm, vigas de amarre de 25x40 cm, columnas de 30x30 cm y 25x25 cm, y zapatas concéntricas de 100x100x25 cm (Df = 1,20 m) arriostradas ortogonalmente con vigas de riostra de 25x30 cm.",
+    "etiquetas": ["SAP2000", "Concreto Armado", "Losas Nervadas", "Fundaciones"],
+    "rol": "Autor de la Memoria Descriptiva y de Cálculos Estructurales (CIV 93.353)",
+    "normativas": ["COVENIN 1753:2006", "COVENIN 2002-88", "ACI 318-19"],
+    "resultados": "Deflexión activa en losa crítica L-1 de 8,41 mm (admisible L/240 = 15,42 mm). Columna crítica trabajando al 12,1% en tramo inferior y 51,3% en columna corta. Zapata crítica Z-1 al 61,3% de la capacidad portante del suelo (1,533 kg/cm² ≤ 2,50 kg/cm²) con verificación holgada por punzonamiento y corte.",
+    "documento_url": "/assets/aistudio/MEMORIA_DESCRIPTIVA_Y_C_LCULOS_16fc2941.pdf",
+    "documento_titulo": "Memoria Descriptiva (15 págs.)",
+    "solo_lectura": true,
+    "orden": 1
+  },
+  {
+    "id": "proj-viga-25x40",
+    "titulo": "Cálculo Estructural de Viga de Carga 25×40 cm (Ejes C–D)",
+    "ubicacion": "Carirubana, Estado Falcón",
+    "anio": 2026,
+    "categoria": "Cálculo de Elementos",
+    "descripcion_corta": "Memoria analítica y validación en SAP2000 por flexión, corte y cuantía geométrica para viga de concreto armado de 5,65 m de luz entre los ejes 2 y 4.",
+    "descripcion_larga": "Análisis y diseño estructural detallado (4 páginas) de la viga de sección 25 × 40 cm (d = 35 cm) ubicada en los ejes C=D entre ejes 2 y 4, sometida a peso propio (250,00 kg/m) y carga transferida de losa (1683,00 kg/m) bajo combinación última C2 = 1983,00 kg/m. Se contrastó el cálculo analítico por flexión y procedimiento B frente al modelo de diseño ACI 318-19 en SAP2000, verificando momentos últimos, cortante en apoyo, cuantías mínima y máxima y detallado longitudinal de refuerzo.",
+    "etiquetas": ["SAP2000", "Flexión y Corte", "ACI 318-19", "Detallado"],
+    "rol": "Ingeniero Calculista Estructural (CIV 93.353)",
+    "normativas": ["ACI 318-19", "COVENIN 1753:2006"],
+    "resultados": "Momento máximo M_max = 7912,79 kg·m con acero requerido A_sp = 6,56 cm² (validado en SAP2000 con 6,559 cm²) y cuantía real ρ = 0,0066 dentro del rango normativo (0,0033 a 0,0135). Detallado definitivo con 2 barras Ø 5/8\" negativas y 2 barras Ø 3/4\" + 1 barra Ø 5/8\" positivas.",
+    "documento_url": "/assets/aistudio/VIGA_25_X_40_EJE_C___EJES_2_Y_4_3a6dd918.pdf",
+    "documento_titulo": "Hoja de Cálculo Viga 25×40 (4 págs.)",
+    "solo_lectura": true,
+    "orden": 2
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "nombreCorto": "Luis Rodríguez",
+  "nombreCompleto": "Luis Antonio Rodríguez Dávila",
+  "titulo": "Ingeniero Civil Especialista en Sismorresistencia",
+  "subtituloEspecialidad": "Ingeniería Estructural, Cimentaciones y Gerencia de Proyectos",
+  "civ": "CIV 93.353",
+  "email": "Luisltr13@gmail.com",
+  "telefono": "+58412-6617036",
+  "ubicacion": "Punta Cardón, Estado Falcón, Venezuela",
+  "resumen": "Ingeniero Civil con más de 29 años de experiencia en supervisión, ejecución y gerencia de proyectos de construcción, mantenimiento e ingeniería estructural. Especialista en naves industriales con tecnología BIM, diseño geotécnico y estructural de cimentaciones e ingeniería sismorresistente bajo normativas venezolanas y americanas.",
+  "linkedinUrl": "",
+  "githubUrl": "",
+  "cvPdfUrl": "/assets/aistudio/LUIS_ANTONIO_RODR_GUEZ_D_VILA_-_copia_212c81b1.pdf",
+  "fotoUrl": "/assets/images/luis_rodriguez_avatar.png",
+  "metricas": [
+    {
+      "valor": "+29 años",
+      "etiqueta": "Trayectoria Profesional",
+      "detalle": "Ingeniero Civil UNEFM desde 1994"
+    },
+    {
+      "valor": "4 etapas",
+      "etiqueta": "Liderazgo Comprobado",
+      "detalle": "Gerencia de obra y superintendencias"
+    },
+    {
+      "valor": "COVENIN · ASCE",
+      "etiqueta": "Criterios Normativos",
+      "detalle": "Estándares venezolanos y americanos"
+    },
+    {
+      "valor": "BIM · Sismo",
+      "etiqueta": "Especialidad Técnica",
+      "detalle": "Naves industriales, cimentaciones y acero"
+    }
+  ],
+  "areasEnfoque": [
+    {
+      "titulo": "Ingeniería Estructural y Sismorresistente",
+      "codigo": "COVENIN 1756 · ASCE 7 · ACI 318",
+      "descripcion": "Análisis dinámico, modelado en ETABS y SAP2000 y evaluación del desempeño sísmico en edificaciones e infraestructura."
+    },
+    {
+      "titulo": "Naves Industriales BIM y Acero",
+      "codigo": "AISC 360/341 · COVENIN 1618",
+      "descripcion": "Proyectos estructurales de naves industriales con tecnología Revit BIM y diseño automatizado de conexiones en RAM Connections."
+    },
+    {
+      "titulo": "Cimentaciones y Gerencia de Obra",
+      "codigo": "SAFE · Geotecnia · Control Técnico",
+      "descripcion": "Diseño geotécnico y estructural de zapatas, losas y pilotes, junto a cómputos métricos, contratación y supervisión integral."
+    }
+  ]
+}

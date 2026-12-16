@@ -1,0 +1,177 @@
+[
+  {
+    "id": "hab-diseno-sismo",
+    "categoria": "Diseño Estructural",
+    "nombre": "Análisis y Diseño Sismorresistente",
+    "nivel": "Avanzado",
+    "orden": 1
+  },
+  {
+    "id": "hab-diseno-cimentaciones",
+    "categoria": "Diseño Estructural",
+    "nombre": "Cimentaciones Superficiales y Profundas (Zapatas, Losas y Pilotes)",
+    "nivel": "Avanzado",
+    "orden": 2
+  },
+  {
+    "id": "hab-diseno-conexiones",
+    "categoria": "Diseño Estructural",
+    "nombre": "Diseño de Conexiones Metálicas",
+    "nivel": "Avanzado",
+    "orden": 3
+  },
+  {
+    "id": "hab-diseno-naves",
+    "categoria": "Diseño Estructural",
+    "nombre": "Proyectos Estructurales de Naves Industriales BIM",
+    "nivel": "Avanzado",
+    "orden": 4
+  },
+  {
+    "id": "hab-sw-autocad",
+    "categoria": "Software",
+    "nombre": "AutoCAD 2D",
+    "nivel": "Avanzado",
+    "orden": 1
+  },
+  {
+    "id": "hab-sw-etabs",
+    "categoria": "Software",
+    "nombre": "ETABS",
+    "nivel": "Avanzado",
+    "orden": 2
+  },
+  {
+    "id": "hab-sw-office",
+    "categoria": "Software",
+    "nombre": "Microsoft Office (Word, Excel, PowerPoint)",
+    "nivel": "Avanzado",
+    "orden": 3
+  },
+  {
+    "id": "hab-sw-ram",
+    "categoria": "Software",
+    "nombre": "RAM Connections",
+    "nivel": "Avanzado",
+    "orden": 4
+  },
+  {
+    "id": "hab-sw-revit",
+    "categoria": "Software",
+    "nombre": "Revit Arquitectura (BIM)",
+    "nivel": "Intermedio",
+    "orden": 5
+  },
+  {
+    "id": "hab-sw-safe",
+    "categoria": "Software",
+    "nombre": "SAFE",
+    "nivel": "Avanzado",
+    "orden": 6
+  },
+  {
+    "id": "hab-sw-sap2000",
+    "categoria": "Software",
+    "nombre": "SAP2000",
+    "nivel": "Avanzado",
+    "orden": 7
+  },
+  {
+    "id": "hab-norm-aci318",
+    "categoria": "Normativas",
+    "nombre": "ACI 318 (Concreto Estructural — EE. UU.)",
+    "nivel": "Avanzado",
+    "orden": 1
+  },
+  {
+    "id": "hab-norm-aisc",
+    "categoria": "Normativas",
+    "nombre": "AISC 360 / 341 (Acero Estructural y Sísmico — EE. UU.)",
+    "nivel": "Avanzado",
+    "orden": 2
+  },
+  {
+    "id": "hab-norm-asce7",
+    "categoria": "Normativas",
+    "nombre": "ASCE 7 (Cargas Mínimas y Diseño Sísmico — EE. UU.)",
+    "nivel": "Avanzado",
+    "orden": 3
+  },
+  {
+    "id": "hab-norm-cov1618",
+    "categoria": "Normativas",
+    "nombre": "COVENIN 1618 (Estructuras de Acero — Venezuela)",
+    "nivel": "Avanzado",
+    "orden": 4
+  },
+  {
+    "id": "hab-norm-cov1753",
+    "categoria": "Normativas",
+    "nombre": "COVENIN 1753 (Proyecto y Construcción en Concreto — Venezuela)",
+    "nivel": "Avanzado",
+    "orden": 5
+  },
+  {
+    "id": "hab-norm-cov1756",
+    "categoria": "Normativas",
+    "nombre": "COVENIN 1756 (Edificaciones Sismorresistentes — Venezuela)",
+    "nivel": "Avanzado",
+    "orden": 6
+  },
+  {
+    "id": "hab-lang-es",
+    "categoria": "Idiomas",
+    "nombre": "Español",
+    "nivel": "Nativo",
+    "orden": 1
+  },
+  {
+    "id": "hab-soft-com",
+    "categoria": "Liderazgo y Gestión",
+    "nombre": "Comunicación asertiva",
+    "nivel": "Avanzado",
+    "orden": 1
+  },
+  {
+    "id": "hab-soft-etica",
+    "categoria": "Liderazgo y Gestión",
+    "nombre": "Ética profesional",
+    "nivel": "Avanzado",
+    "orden": 2
+  },
+  {
+    "id": "hab-soft-lid",
+    "categoria": "Liderazgo y Gestión",
+    "nombre": "Liderazgo de equipos",
+    "nivel": "Avanzado",
+    "orden": 3
+  },
+  {
+    "id": "hab-soft-org",
+    "categoria": "Liderazgo y Gestión",
+    "nombre": "Organización y planificación",
+    "nivel": "Avanzado",
+    "orden": 4
+  },
+  {
+    "id": "hab-soft-res",
+    "categoria": "Liderazgo y Gestión",
+    "nombre": "Orientación a resultados",
+    "nivel": "Avanzado",
+    "orden": 5
+  },
+  {
+    "id": "hab-soft-prob",
+    "categoria": "Liderazgo y Gestión",
+    "nombre": "Resolución de problemas y toma de decisiones",
+    "nivel": "Avanzado",
+    "orden": 6
+  },
+  {
+    "id": "hab-soft-equipo",
+    "categoria": "Liderazgo y Gestión",
+    "nombre": "Trabajo en equipo",
+    "nivel": "Avanzado",
+    "orden": 7
+  }
+]

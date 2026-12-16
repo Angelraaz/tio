@@ -1,0 +1,65 @@
+[
+  {
+    "id": "edu-inesa-bim",
+    "titulo": "Especialista en Proyectos Estructurales de Naves Industriales con tecnología BIM",
+    "institucion": "Inesa Adiestramiento",
+    "anio": "2017",
+    "tipo": "Especialización",
+    "detalle": "Modelado BIM y cálculo estructural de naves industriales en acero",
+    "orden": 1
+  },
+  {
+    "id": "edu-revit-autocad",
+    "titulo": "Revit Architecture & AutoCAD Bidimensional",
+    "institucion": "Arts Instituto de Computación Gráfica",
+    "anio": "2017",
+    "tipo": "Certificación Técnica",
+    "detalle": "80 horas académicas · Documentación y modelado BIM",
+    "orden": 2
+  },
+  {
+    "id": "edu-cimentaciones",
+    "titulo": "Diplomado en Diseño Geotécnico y Estructural de Cimentaciones para Edificaciones",
+    "institucion": "Sísmica Adiestramiento",
+    "anio": "2016",
+    "tipo": "Diplomado",
+    "detalle": "Zapatas, losas de fundación y cimentaciones profundas sobre pilotes",
+    "orden": 3
+  },
+  {
+    "id": "edu-sismorresistente",
+    "titulo": "Diplomado en Ingeniería Estructural y Sismorresistente para Edificaciones",
+    "institucion": "Sísmica Adiestramiento",
+    "anio": "2015",
+    "tipo": "Diplomado",
+    "detalle": "Análisis sísmico, desempeño estructural y detallado sismorresistente",
+    "orden": 4
+  },
+  {
+    "id": "edu-ram-connections",
+    "titulo": "Diseño Automatizado de Conexiones Metálicas para Edificaciones (RAM Connections)",
+    "institucion": "Steel Consultores Estructurales, C.A.",
+    "anio": "2015",
+    "tipo": "Certificación Técnica",
+    "detalle": "60 horas académicas · Conexiones apernadas y soldadas en acero",
+    "orden": 5
+  },
+  {
+    "id": "edu-sap2000",
+    "titulo": "Especialista Sismorresistente de Estructuras SAP2000",
+    "institucion": "Steel Consultores Estructurales, C.A.",
+    "anio": "2014",
+    "tipo": "Certificación Técnica",
+    "detalle": "60 horas académicas · Análisis modal espectral y diseño sismorresistente",
+    "orden": 6
+  },
+  {
+    "id": "edu-unefm",
+    "titulo": "Ingeniero Civil",
+    "institucion": "Universidad Nacional Experimental Francisco de Miranda (UNEFM)",
+    "anio": "1994",
+    "tipo": "Título Universitario",
+    "detalle": "Coro, Estado Falcón · Registro CIV 93.353",
+    "orden": 7
+  }
+]

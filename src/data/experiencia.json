@@ -1,0 +1,62 @@
+[
+  {
+    "id": "exp-cr-alianza-crp",
+    "cargo": "Gerente de Obra",
+    "empresa": "Servicios Profesionales C&R (Alianza CRP)",
+    "ubicacion": "Falcón, Venezuela",
+    "periodo_inicio": "2021",
+    "periodo_fin": "2023",
+    "descripcion": "Dirección técnica y administrativa de obras civiles, coordinando la ejecución en campo y la articulación entre contratistas, supervisión e instancias técnicas.",
+    "logros": [
+      "Gestionó recursos humanos, materiales y equipos asegurando la continuidad operativa de los frentes de obra.",
+      "Controló avances físicos, cómputos métricos y presupuesto mediante seguimiento sistemático de partidas.",
+      "Coordinó contratistas, equipos de supervisión e instancias técnicas para el cumplimiento de especificaciones."
+    ],
+    "orden": 1
+  },
+  {
+    "id": "exp-pdvsa-crp",
+    "cargo": "Superintendente de Mantenimiento de Instalaciones no Industriales",
+    "empresa": "PDVSA Cardón y Amuay (Centro de Refinación Paraguaná)",
+    "ubicacion": "Falcón, Venezuela",
+    "periodo_inicio": "2006",
+    "periodo_fin": "2019",
+    "descripcion": "Liderazgo integral de los procesos de mantenimiento, recuperación y conservación de edificaciones e infraestructura civil no industrial del Centro de Refinación Paraguaná.",
+    "logros": [
+      "Lideró el mantenimiento de viviendas, edificios, escuelas, clubes, apartamentos, vialidad, áreas verdes y alumbrado público maximizando su vida útil.",
+      "Elaboró alcances técnicos, partidas, cómputos métricos y especificaciones técnicas para la recuperación de instalaciones propiedad de PDVSA.",
+      "Coordinó la contratación y ejecución continua de obras y servicios en oficinas, viviendas, clubes e instalaciones deportivas.",
+      "Supervisó el mantenimiento de sistemas hidroneumáticos y equipos de climatización (chillers, unidades compactas y split)."
+    ],
+    "orden": 2
+  },
+  {
+    "id": "exp-unefm-pdvsa",
+    "cargo": "Ingeniero Civil de Obra",
+    "empresa": "Convenio UNEFM-PDVSA / Costa Norte",
+    "ubicacion": "Falcón, Venezuela",
+    "periodo_inicio": "Septiembre 2004",
+    "periodo_fin": "Enero 2006",
+    "descripcion": "Supervisión técnica en campo y control documental para proyectos de infraestructura ejecutados bajo el convenio interinstitucional.",
+    "logros": [
+      "Verificó en obra el cumplimiento estricto de especificaciones técnicas, cronogramas de ejecución y normas de seguridad.",
+      "Elaboró cómputos métricos, partidas y reportes periódicos de avance físico para el seguimiento de proyectos asignados."
+    ],
+    "orden": 3
+  },
+  {
+    "id": "exp-hidrofalcon",
+    "cargo": "Superintendente Operativo",
+    "empresa": "HidroFalcón",
+    "ubicacion": "Paraguaná, Falcón, Venezuela",
+    "periodo_inicio": "Agosto 1995",
+    "periodo_fin": "Febrero 2004",
+    "descripcion": "Dirección operativa y mantenimiento de redes hidráulicas de agua potable y recolección de aguas servidas en la Península de Paraguaná.",
+    "logros": [
+      "Coordinó operación, contratación y ejecución de obras para el mantenimiento continuo de redes de distribución de agua potable y aguas servidas.",
+      "Dirigió planes de suministro hídrico hacia sectores de la Península de Paraguaná y el Centro de Refinación Paraguaná.",
+      "Representó a la institución en mesas técnicas con organismos del Estado y comunidades para planes de mejora y contingencia ante emergencias."
+    ],
+    "orden": 4
+  }
+]
